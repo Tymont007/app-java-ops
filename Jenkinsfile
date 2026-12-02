@@ -12,7 +12,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git url: 'https://github.com/Tymont007/app-java-ops.git', branch: 'main'
+                git url: 'https://github.com/Tymont007/app-1-ops.git', branch: 'main'
             }
         }
 
